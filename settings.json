@@ -1,5 +1,9 @@
 {
   "includeCoAuthoredBy": false,
+  "env": {
+    "GATEGUARD_BASH_ROUTINE_DISABLED": "1",
+    "ECC_DISABLED_HOOKS": "pre:edit-write:gateguard-fact-force"
+  },
   "hooks": {
     "Stop": [
       {
