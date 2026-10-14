@@ -27,6 +27,8 @@ paste-cache/
 telemetry/
 .last-cleanup
 .last-update-result.json
+# ECC 런타임 기록 (skill 실행 로그, MCP discover 캐시)
+/state/
 
 # Background daemon runtime state (local control keys, sockets, PIDs)
 daemon/
