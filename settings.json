@@ -1,9 +1,9 @@
 {
-  "includeCoAuthoredBy": false,
   "env": {
     "GATEGUARD_BASH_ROUTINE_DISABLED": "1",
     "ECC_DISABLED_HOOKS": "pre:edit-write:gateguard-fact-force,stop:desktop-notify"
   },
+  "includeCoAuthoredBy": false,
   "hooks": {
     "Stop": [
       {
@@ -34,7 +34,8 @@
     "plugin-dev@claude-plugins-official": false,
     "explanatory-output-style@claude-plugins-official": false,
     "superpowers@claude-plugins-official": false,
-    "fluent-korean@fluent-korean": true
+    "fluent-korean@fluent-korean": true,
+    "claude-md-management@anthropic-plugin-directory": true
   },
   "extraKnownMarketplaces": {
     "ecc": {
