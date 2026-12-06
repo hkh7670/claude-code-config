@@ -2,47 +2,45 @@
 .DS_Store
 
 # Conversation history & runtime data (machine-specific, sensitive, huge)
-projects/
-sessions/
-session-data/
-session-env/
+/projects/
+/sessions/
+/session-data/
+/session-env/
 history.jsonl
-todos/
-plans/
-file-history/
-shell-snapshots/
+/todos/
+/plans/
+/file-history/
+/shell-snapshots/
 
 # Logs
 *.log
-bash-commands.log
-cost-tracker.log
 
 # Caches & local state
-cache/
-backups/
-metrics/
-statsig/
+/cache/
+/backups/
+/metrics/
+/statsig/
 mcp-needs-auth-cache.json
-paste-cache/
-telemetry/
+/paste-cache/
+/telemetry/
 .last-cleanup
 .last-update-result.json
 # ECC 런타임 기록 (skill 실행 로그, MCP discover 캐시)
 /state/
 
 # Background daemon runtime state (local control keys, sockets, PIDs)
-daemon/
+/daemon/
 
 # IDE extension connection state (contains local auth token when connected)
-ide/
+/ide/
 
 # Background job runtime state (session-specific; keep pins.json)
 jobs/*/
 jobs/.draft-*
 
 # Plugin install state (re-installed per machine)
-plugins/
-.agents/
+/plugins/
+/.agents/
 
 # Built-in skill sync cache (re-downloaded per machine)
 skills/synced/
@@ -50,10 +48,11 @@ skills/.trash/
 # 루트의 ECC 설치 상태(install-state.json, state.db)만 제외한다.
 # 선행 슬래시가 없으면 rules/ecc/ 같은 하위 경로까지 매칭되어 실제 룰이 무시된다.
 /ecc/
-homunculus/
+/homunculus/
 
 # Credentials (defensive)
 .credentials*
+.env*
 *.token
 *api*key*
 *.key
