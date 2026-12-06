@@ -44,6 +44,8 @@ alias claude-push='git -C ~/.claude add . && git -C ~/.claude commit -m "update"
 
 - 런타임 데이터 — 대화 기록, 로그, 캐시
 - 플러그인 설치 상태 — `plugins/`, `.agents/`, 루트 `ecc/` (머신마다 재설치)
-  - `.gitignore`에 `ecc/`가 아닌 `/ecc/`로 앵커링 — 슬래시 없으면 `rules/ecc/`까지 무시됨
-- 자격증명 — `.credentials*`, `*.token`, `*api*key*`
+- 스킬 동기화 캐시 — `skills/synced/`, `skills/.trash/` (claude.ai 계정 스킬, 머신마다 재동기화)
+- 자격증명 — `.credentials*`, `.env*`, `*.token`, `*api*key*`
 - `telemetry/` — 계정 UUID 포함된 전송 실패 로그
+
+런타임 디렉터리 패턴은 모두 `/ecc/`처럼 선행 `/`로 앵커링 — 슬래시 없으면 `rules/ecc/`, `memory/plans/` 같은 하위 경로까지 무시됨
