@@ -63,5 +63,10 @@
   },
   "tui": "fullscreen",
   "theme": "auto",
-  "editorMode": "normal"
+  "editorMode": "normal",
+  "modelSettings": {
+    "claude-opus-5-6": {
+      "effortLevel": "medium"
+    }
+  }
 }
